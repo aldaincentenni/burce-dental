@@ -1,0 +1,1 @@
+Upload/replace all files in your GitHub repository root. Includes dentist photo, updated name/location, services, Google Maps, Messenger button, clinical cases, sitemap, robots.txt, and SEO meta tags.
